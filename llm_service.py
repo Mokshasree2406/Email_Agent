@@ -4,7 +4,7 @@ import json
 
 class GoogleLLM:
     def __init__(self, model="gemini-2.5-flash", api_key=None):
-        self.api_key = api_key if api_key else "AIzaSyDa8ynsZgDWmE4jiaAl16K1qGJNIBp5qhw"
+        self.api_key = api_key if api_key else "[Enter API key]"
 
         if not self.api_key:
             raise RuntimeError("GOOGLE_API_KEY not set")
@@ -101,4 +101,5 @@ def get_gemini_response(prompt_type, user_instruction, email_content):
         return response_text
 
     except Exception as e:
+
         return f"System Error: {str(e)}"
