@@ -29,7 +29,7 @@ with st.sidebar:
     # if api_key:
     #     configure_genai(api_key)
     #     st.success("Connected")
-    api_key = "AIzaSyDa8ynsZgDWmE4jiaAl16K1qGJNIBp5qhw"
+    api_key = "[Enter API Key]"
     configure_genai(api_key)
     st.markdown("---")
     if st.button("📥 Inbox", use_container_width=True):
@@ -195,4 +195,5 @@ with col_right:
 
     else:
         st.markdown("*Select an email to chat.*")
+
         st.image("https://cdn-icons-png.flaticon.com/512/2665/2665448.png", width=100)  # Placeholder
