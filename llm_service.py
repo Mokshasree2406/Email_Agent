@@ -32,7 +32,7 @@ class GoogleLLM:
             return f"Error calling Google API: {str(e)}"
 
 
-CURRENT_API_KEY = "AIzaSyDa8ynsZgDWmE4jiaAl16K1qGJNIBp5qhw"
+CURRENT_API_KEY = "[Enter API Key]"
 
 
 def configure_genai(api_key):
@@ -103,3 +103,4 @@ def get_gemini_response(prompt_type, user_instruction, email_content):
     except Exception as e:
 
         return f"System Error: {str(e)}"
+
